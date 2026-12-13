@@ -58,26 +58,23 @@
         height: auto;
         margin: 0 auto 28px;
       }
-      h1 {
-        margin: 0;
-        font-size: clamp(1.5rem, 4.6vw, 2rem);
-        line-height: 1.1;
+      .tagline {
+        margin: 0 auto;
+        font-size: clamp(1.6rem, 5.4vw, 2.25rem);
+        line-height: 1.2;
         letter-spacing: -0.01em;
+        font-weight: 700;
+        color: var(--blue);
+        max-width: 22ch;
       }
       .acn {
-        margin: 6px 0 0;
+        margin: 16px 0 0;
         color: var(--sub);
-        font-size: 0.95rem;
+        font-size: 0.9rem;
       }
-      .tagline {
-        margin: 28px auto 0;
-        font-size: clamp(1.2rem, 3.6vw, 1.5rem);
-        font-weight: 600;
-        color: var(--blue);
-        max-width: 30ch;
-      }
-      main {
-        padding: 56px 0 40px;
+      main.wrap {
+        padding-top: 72px;
+        padding-bottom: 40px;
       }
       h2 {
         font-size: 1.35rem;
@@ -96,9 +93,39 @@
           0 6px 20px rgba(27, 34, 51, 0.06);
         border-top: 4px solid var(--gold);
       }
+      .app-head {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 12px;
+      }
+      .app-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 13px;
+        flex: none;
+      }
       .app h3 {
-        margin: 0 0 6px;
-        font-size: 1.25rem;
+        margin: 0;
+        font-size: 1.3rem;
+      }
+      .app .visit {
+        margin-top: 14px;
+      }
+      .app .visit a {
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .app .visit a:hover {
+        text-decoration: underline;
+      }
+      .sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
       }
       .app p {
         margin: 0;
@@ -127,18 +154,21 @@
     <header>
       <div class="wrap">
         <img class="logo" src="logo.webp" width="1131" height="920" alt="Wonder Owl logo: an owl looking through a telescope" />
-        <h1>Wonder Owl Pty Ltd</h1>
-        <p class="acn">ACN 704 347 973</p>
-        <p class="tagline">We make apps that turn curiosity into knowledge.</p>
+        <h1 class="tagline">We make apps that turn curiosity into knowledge.</h1>
+        <p class="acn">Wonder Owl Pty Ltd · ACN 704 347 973</p>
       </div>
     </header>
     <main class="wrap">
       <section aria-labelledby="apps">
         <h2 id="apps">Our apps</h2>
         <article class="app">
-          <h3><a href="https://interestingly.app">interestingly</a></h3>
+          <div class="app-head">
+            <img class="app-icon" src="interestingly-icon.png" width="56" height="56" alt="" />
+            <h3>interestingly</h3>
+          </div>
           <p>Short illustrated stories, each followed by two quick games.</p>
           <p class="when">Launching in 2027.</p>
+          <p class="visit"><a href="https://interestingly.app">Visit<span aria-hidden="true"> →</span><span class="sr"> interestingly.app</span></a></p>
         </article>
       </section>
       <section aria-labelledby="contact">
