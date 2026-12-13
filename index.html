@@ -6,13 +6,14 @@
     <title>Wonder Owl Pty Ltd</title>
     <meta name="description" content="Wonder Owl makes apps that turn curiosity into knowledge." />
     <link rel="canonical" href="https://wonderowl.com.au/" />
-    <meta name="theme-color" content="#1d3fa8" />
+    <meta name="theme-color" content="#fcf9f4" />
+    <link rel="icon" href="logo.webp" type="image/webp" />
     <style>
       :root {
-        --blue: #1d3fa8;
-        --blue-deep: #142c78;
-        --gold: #e2b23c;
-        --gold-soft: #f7ecd0;
+        --blue: #12325f;
+        --blue-deep: #0d2547;
+        --gold: #c99a3c;
+        --gold-soft: #f4ead3;
         --ink: #1b2233;
         --sub: #4b5468;
         --bg: #fbf8f1;
@@ -45,42 +46,34 @@
         padding: 0 24px;
       }
       header {
-        background: var(--blue);
-        color: #fff;
-        padding: 64px 0 72px;
+        background: #fcf9f4;
+        color: var(--blue);
+        padding: 48px 0 56px;
         border-bottom: 6px solid var(--gold);
-      }
-      .brand {
-        display: flex;
-        align-items: center;
-        gap: 18px;
+        text-align: center;
       }
       .logo {
-        width: 72px;
-        height: 72px;
-        flex: none;
-      }
-      .logo img {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
+        display: block;
+        width: min(340px, 78vw);
+        height: auto;
+        margin: 0 auto 28px;
       }
       h1 {
         margin: 0;
-        font-size: clamp(2rem, 6vw, 2.8rem);
+        font-size: clamp(1.5rem, 4.6vw, 2rem);
         line-height: 1.1;
         letter-spacing: -0.01em;
       }
       .acn {
         margin: 6px 0 0;
-        color: #d8e0f7;
+        color: var(--sub);
         font-size: 0.95rem;
       }
       .tagline {
-        margin: 36px 0 0;
-        font-size: clamp(1.25rem, 3.6vw, 1.6rem);
+        margin: 28px auto 0;
+        font-size: clamp(1.2rem, 3.6vw, 1.5rem);
         font-weight: 600;
-        color: var(--gold-soft);
+        color: var(--blue);
         max-width: 30ch;
       }
       main {
@@ -133,13 +126,9 @@
   <body>
     <header>
       <div class="wrap">
-        <div class="brand">
-          <!-- LOGO: replace this comment with <div class="logo"><img src="logo.svg" alt="Wonder Owl logo" /></div> -->
-          <div>
-            <h1>Wonder Owl Pty Ltd</h1>
-            <p class="acn">ACN 704 347 973</p>
-          </div>
-        </div>
+        <img class="logo" src="logo.webp" width="1131" height="920" alt="Wonder Owl logo: an owl looking through a telescope" />
+        <h1>Wonder Owl Pty Ltd</h1>
+        <p class="acn">ACN 704 347 973</p>
         <p class="tagline">We make apps that turn curiosity into knowledge.</p>
       </div>
     </header>
