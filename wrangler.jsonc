@@ -1,0 +1,21 @@
+// wonderowl.com.au on Cloudflare: static files only (Workers static assets, Cloudflare's current
+// "Pages"). There is no Worker script ("main") and no run_worker_first, so every request is served
+// straight from the files (free, no code runs) and `_headers` applies to every response, including
+// the not-found page. Deploy with deploy-cloudflare.sh (browser sign-in, then sign-out).
+{
+  "name": "wonderowl",
+  // The Cloudflare account that also holds interestingly.app (not secret).
+  "account_id": "6a9a1879360153867f6e885e0ccb5da7",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    // Filled by deploy-cloudflare.sh with only the site's own files; never committed.
+    "directory": "./.deploy",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+  },
+  // The test address (wonderowl.<account>.workers.dev). _headers marks it noindex.
+  "workers_dev": true,
+  // No extra per-version test addresses.
+  "preview_urls": false,
+  "observability": { "enabled": false },
+}
