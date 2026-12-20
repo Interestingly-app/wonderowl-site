@@ -1,0 +1,1 @@
+DM Sans (400, 500) by the DM Sans Project Authors, licensed under the SIL Open Font License 1.1 (https://openfontlicense.org). Copied from @expo-google-fonts/dm-sans, the same files the app uses.
