@@ -195,21 +195,24 @@ section + section {
   color: var(--app-ink);
   white-space: nowrap;
 }
-/* The dotless ı with the Sunbeam star centred above its stem, as in the app. The ı keeps its full
-   width (no tightening), so the middle of its box is the middle of the stem. */
+/* The dotless ı with the official Sunbeam star above its stem. The ı keeps its full width (no
+   tightening) and a line height of 1, so the star's place can be measured from its box. */
 .wordmark .i {
   position: relative;
   display: inline-block;
   letter-spacing: 0;
+  line-height: 1;
   margin-right: -0.01em;
 }
 .wordmark .star {
+  /* The official star (reference/brand/mark.svg): twice the stem width, centred over the
+     stem, half a stem width above it. Measured on Outfit 800: stem 0.174em wide, its top
+     0.381em below the top of the ı box at line-height 1. */
   position: absolute;
-  /* The middle of the ı's box, plus a small optical nudge so the star sits over the stem. */
-  left: calc(50% + 0.015em);
-  top: 0.02em;
-  width: 0.42em;
-  height: 0.42em;
+  left: 50%;
+  top: -0.035em;
+  width: 0.348em;
+  height: 0.329em;
   transform: translateX(-50%);
   fill: var(--app-star);
 }
@@ -288,7 +291,19 @@ footer a {
   color: var(--sub);
 }
 
+/* Lines that would otherwise end in a dangling dot: each part on its own line, no dot (phones). */
+.part {
+  white-space: nowrap;
+}
 @media (max-width: 480px) {
+  .when .sep,
+  footer p + p .sep {
+    display: none;
+  }
+  .when .part,
+  footer p + p .part {
+    display: block;
+  }
   .nav ul {
     gap: 16px;
   }
@@ -321,5 +336,13 @@ footer a {
   }
   .app-body {
     padding: 20px 8px 8px;
+  }
+}
+@media (max-width: 359px) {
+  footer .sep {
+    display: none;
+  }
+  footer .part {
+    display: block;
   }
 }
