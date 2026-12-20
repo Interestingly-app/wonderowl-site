@@ -1,0 +1,278 @@
+/* Wonder Owl Pty Ltd: one static page. Colours are the existing navy-and-gold tokens taken from
+   the logo; the interestingly card uses that app's own wordmark colours (Deep Lagoon, Sunbeam). */
+@font-face {
+  font-family: 'Outfit';
+  font-weight: 800;
+  font-display: swap;
+  src: url('fonts/outfit-800.ttf') format('truetype');
+}
+
+:root {
+  --blue: #12325f;
+  --blue-deep: #0d2547;
+  --gold: #c99a3c;
+  --gold-soft: #f4ead3;
+  --ink: #1b2233;
+  --sub: #4b5468;
+  --bg: #fbf8f1;
+  --card: #ffffff;
+  --line: #e6dfcf;
+  --app-ink: #08323c;
+  --app-star: #ffc145;
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  /* The headline face. The serif trial swaps this one value (no font file: the system's serif). */
+  --display: var(--sans);
+}
+
+/* Serif display trial (brief 02, optional): add class="serif" to <html> to try it. */
+.serif {
+  --display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 17px;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+a {
+  color: var(--blue);
+}
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Navigation: the name, then Our apps and Contact. */
+.nav {
+  background: #fcf9f4;
+  border-bottom: 1px solid var(--line);
+}
+.nav .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--blue-deep);
+  text-decoration: none;
+}
+.nav ul {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 15px;
+}
+.nav ul a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.nav ul a:hover {
+  text-decoration: underline;
+}
+
+/* The company: a smaller logo so the purpose leads, then a fine gold divider. */
+header.hero {
+  background: #fcf9f4;
+  text-align: center;
+  padding: 48px 0 56px;
+}
+.logo {
+  display: block;
+  width: min(220px, 56vw);
+  height: auto;
+  margin: 0 auto 28px;
+}
+.hero h1 {
+  margin: 0 auto;
+  max-width: 24ch;
+  text-wrap: balance;
+  font-family: var(--display);
+  font-size: clamp(28px, 1.2rem + 2.4vw, 44px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  color: var(--blue);
+}
+.serif .hero h1 {
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.philosophy {
+  margin: 20px auto 0;
+  max-width: 34em;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--sub);
+}
+.divider {
+  width: 72px;
+  height: 0;
+  margin: 40px auto 0;
+  border: 0;
+  border-top: 1px solid var(--gold);
+}
+
+main.wrap {
+  padding-top: 56px;
+  padding-bottom: 48px;
+}
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 0 0 20px;
+  color: var(--blue-deep);
+}
+section + section {
+  margin-top: 56px;
+}
+
+/* Our apps: one card per app, in the app's own identity. */
+.app {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow:
+    0 1px 2px rgba(27, 34, 51, 0.06),
+    0 6px 20px rgba(27, 34, 51, 0.06);
+  border-top: 4px solid var(--gold);
+}
+.app-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.app-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 13px;
+  flex: none;
+}
+.app .app-head .wordmark {
+  margin: 0;
+  font-family: 'Outfit', var(--sans);
+  font-weight: 800;
+  font-size: 34px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--app-ink);
+}
+/* The dotless ı with the Sunbeam star in place of its dot, as on interestingly.app. */
+.wordmark .i {
+  position: relative;
+  display: inline-block;
+}
+.wordmark .star {
+  position: absolute;
+  left: 50%;
+  top: 0.02em;
+  width: 0.42em;
+  height: 0.42em;
+  transform: translateX(-50%);
+  fill: var(--app-star);
+}
+.app h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.app p {
+  margin: 0;
+  color: var(--sub);
+}
+.app .promise {
+  margin-top: 16px;
+  color: var(--ink);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 24px;
+}
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 10px;
+  background: var(--blue-deep);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.button:hover {
+  background: var(--blue);
+}
+.app .when {
+  color: var(--sub);
+  font-weight: 600;
+}
+
+.contact {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Footer: company details, the three links, copyright. Wraps naturally on phones. */
+footer {
+  padding: 32px 0 48px;
+  color: var(--sub);
+  font-size: 15px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+footer p {
+  margin: 0 0 8px;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 0;
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+.links li + li::before {
+  content: '|';
+  content: '|' / '';
+  margin: 0 10px;
+  color: var(--line);
+}
+.sep {
+  margin: 0 8px;
+}
+
+@media (max-width: 480px) {
+  .nav ul {
+    gap: 16px;
+  }
+  .app {
+    padding: 22px;
+  }
+  .app .app-head .wordmark {
+    font-size: 30px;
+  }
+}

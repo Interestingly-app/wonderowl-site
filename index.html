@@ -2,173 +2,60 @@
 <html lang="en-AU">
   <head>
     <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"
+    />
+    <meta name="referrer" content="no-referrer" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Wonder Owl Pty Ltd</title>
-    <meta name="description" content="Wonder Owl makes apps that turn curiosity into knowledge." />
+    <meta name="description" content="We build apps for curious minds." />
     <link rel="canonical" href="https://wonderowl.com.au/" />
     <meta name="theme-color" content="#fcf9f4" />
     <link rel="icon" href="logo.webp" type="image/webp" />
-    <style>
-      :root {
-        --blue: #12325f;
-        --blue-deep: #0d2547;
-        --gold: #c99a3c;
-        --gold-soft: #f4ead3;
-        --ink: #1b2233;
-        --sub: #4b5468;
-        --bg: #fbf8f1;
-        --card: #ffffff;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      html {
-        -webkit-text-size-adjust: 100%;
-      }
-      body {
-        margin: 0;
-        font-family:
-          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-        color: var(--ink);
-        background: var(--bg);
-        line-height: 1.55;
-      }
-      a {
-        color: var(--blue);
-      }
-      a:focus-visible {
-        outline: 3px solid var(--gold);
-        outline-offset: 2px;
-      }
-      .wrap {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 0 24px;
-      }
-      header {
-        background: #fcf9f4;
-        color: var(--blue);
-        padding: 48px 0 56px;
-        border-bottom: 6px solid var(--gold);
-        text-align: center;
-      }
-      .logo {
-        display: block;
-        width: min(340px, 78vw);
-        height: auto;
-        margin: 0 auto 28px;
-      }
-      .tagline {
-        margin: 0 auto;
-        font-size: clamp(1.6rem, 5.4vw, 2.25rem);
-        line-height: 1.2;
-        letter-spacing: -0.01em;
-        font-weight: 700;
-        color: var(--blue);
-        max-width: 22ch;
-      }
-      .acn {
-        margin: 16px 0 0;
-        color: var(--sub);
-        font-size: 0.9rem;
-      }
-      main.wrap {
-        padding-top: 72px;
-        padding-bottom: 40px;
-      }
-      h2 {
-        font-size: 1.35rem;
-        margin: 0 0 16px;
-        color: var(--blue-deep);
-      }
-      section + section {
-        margin-top: 48px;
-      }
-      .app {
-        background: var(--card);
-        border-radius: 16px;
-        padding: 24px;
-        box-shadow:
-          0 1px 2px rgba(27, 34, 51, 0.06),
-          0 6px 20px rgba(27, 34, 51, 0.06);
-        border-top: 4px solid var(--gold);
-      }
-      .app-head {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        margin-bottom: 12px;
-      }
-      .app-icon {
-        width: 56px;
-        height: 56px;
-        border-radius: 13px;
-        flex: none;
-      }
-      .app h3 {
-        margin: 0;
-        font-size: 1.3rem;
-      }
-      .app .visit {
-        margin-top: 14px;
-      }
-      .app .visit a {
-        font-weight: 600;
-        text-decoration: none;
-      }
-      .app .visit a:hover {
-        text-decoration: underline;
-      }
-      .sr {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip: rect(0 0 0 0);
-        white-space: nowrap;
-      }
-      .app p {
-        margin: 0;
-        color: var(--sub);
-      }
-      .app .when {
-        margin-top: 10px;
-        font-weight: 600;
-        color: var(--ink);
-      }
-      .contact {
-        font-size: 1.1rem;
-      }
-      footer {
-        padding: 32px 0 48px;
-        color: var(--sub);
-        font-size: 0.9rem;
-        border-top: 1px solid #e6dfcf;
-      }
-      footer p {
-        margin: 0 0 6px;
-      }
-    </style>
+    <link rel="stylesheet" href="styles.css?v=20261220" />
   </head>
   <body>
-    <header>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a class="brand" href="/">Wonder Owl</a>
+        <ul>
+          <li><a href="#apps">Our apps</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <header class="hero">
       <div class="wrap">
         <img class="logo" src="logo.webp" width="1131" height="920" alt="Wonder Owl logo: an owl looking through a telescope" />
-        <h1 class="tagline">We make apps that turn curiosity into knowledge.</h1>
-        <p class="acn">Wonder Owl Pty Ltd · ACN 704 347 973</p>
+        <h1>We build apps for curious minds.</h1>
+        <p class="philosophy">
+          We believe curiosity makes life richer. At Wonder Owl, we create thoughtful digital
+          experiences that make discovering and understanding the world a pleasure.
+        </p>
+        <hr class="divider" />
       </div>
     </header>
     <main class="wrap">
       <section aria-labelledby="apps">
         <h2 id="apps">Our apps</h2>
-        <article class="app">
+        <article class="app" aria-labelledby="app-interestingly">
           <div class="app-head">
             <img class="app-icon" src="interestingly-icon.png" width="56" height="56" alt="" />
-            <h3>interestingly</h3>
+            <p class="wordmark" id="app-interestingly" aria-label="Interestingly">
+              <span class="i" aria-hidden="true">ı<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z" /></svg></span><span aria-hidden="true">nterestingly</span>
+            </p>
           </div>
-          <p>Short illustrated stories, each followed by two quick games.</p>
-          <p class="when">Launching in 2027.</p>
-          <p class="visit"><a href="https://interestingly.app">Visit<span aria-hidden="true"> →</span><span class="sr"> interestingly.app</span></a></p>
+          <h3>Life is more interesting when you are curious.</h3>
+          <p>
+            Discover the extraordinary stories behind ordinary things. Then enjoy seeing what you can
+            figure out.
+          </p>
+          <p class="promise">Extraordinary stories. Two playful games.<br />A little discovery every day.</p>
+          <div class="actions">
+            <a class="button" href="https://interestingly.app">Discover Interestingly</a>
+            <span class="when">Coming January 2027</span>
+          </div>
         </article>
       </section>
       <section aria-labelledby="contact">
@@ -178,8 +65,13 @@
     </main>
     <footer>
       <div class="wrap">
+        <p>Wonder Owl Pty Ltd<span class="sep" aria-hidden="true">|</span>ACN 704 347 973</p>
+        <ul class="links">
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://interestingly.app/privacy">Privacy policy</a></li>
+          <li><a href="https://interestingly.app/support">App support</a></li>
+        </ul>
         <p>© 2026 Wonder Owl Pty Ltd</p>
-        <p><a href="https://interestingly.app/privacy">interestingly privacy policy</a></p>
       </div>
     </footer>
   </body>

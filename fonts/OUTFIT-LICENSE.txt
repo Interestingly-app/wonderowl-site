@@ -1,0 +1,1 @@
+Outfit (ExtraBold 800) by the Outfit Project Authors, licensed under the SIL Open Font License 1.1 (https://openfontlicense.org). Copied from @expo-google-fonts/outfit.
