@@ -8,8 +8,8 @@ send real security headers. No Worker script runs, so requests are free. Moved f
 - Merging does **not** publish. Run `sh deploy-cloudflare.sh` after a merge (you click Allow in
   the browser; it signs out afterwards). It uploads only the site files.
 - `404.html` is the not-found page (`not_found_handling: "404-page"`).
-- The test address `wonderowl.interestingly.workers.dev` sends `X-Robots-Tag: noindex` (see
-  `_headers`).
+- The workers.dev test address is off (`"workers_dev": false`); if it's ever switched back on,
+  `_headers` marks it noindex.
 
 - Fonts, all served from this site (no Google Fonts or other outside font service): the system
   serif for the headline and the system sans-serif for the company text; Outfit 700/800 and DM Sans
