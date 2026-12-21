@@ -13,8 +13,9 @@
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash",
   },
-  // The test address (wonderowl.<account>.workers.dev). _headers marks it noindex.
-  "workers_dev": true,
+  // The workers.dev test address is off since the move (owner, 21 Dec). If it's ever switched
+  // back on, _headers marks it noindex.
+  "workers_dev": false,
   // No extra per-version test addresses.
   "preview_urls": false,
   "observability": { "enabled": false },
