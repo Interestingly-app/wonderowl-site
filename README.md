@@ -7,6 +7,8 @@ send real security headers. No Worker script runs, so requests are free. Moved f
 
 - Merging does **not** publish. Run `sh deploy-cloudflare.sh` after a merge (you click Allow in
   the browser; it signs out afterwards). It uploads only the site files.
+- `_redirects`: `/privacy` and `/support` go to the app's pages on interestingly.app (301), so
+  links already given out keep working.
 - `404.html` is the not-found page (`not_found_handling: "404-page"`).
 - The workers.dev test address is off (`"workers_dev": false`); if it's ever switched back on,
   `_headers` marks it noindex.
