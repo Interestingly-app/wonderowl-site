@@ -12,7 +12,7 @@ export WRANGLER_SEND_METRICS=false
 git fetch -q origin
 rm -rf .deploy
 mkdir .deploy
-git archive "$REF" index.html 404.html styles.css logo.webp interestingly-icon.png _headers fonts | tar -x -C .deploy
+git archive "$REF" index.html 404.html styles.css logo.webp interestingly-icon.png _headers _redirects fonts | tar -x -C .deploy
 echo "Deploying these files from $REF:"
 (cd .deploy && find . -type f | sort)
 

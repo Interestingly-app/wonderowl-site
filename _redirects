@@ -1,0 +1,6 @@
+# Old links (for example ones given to Apple) to the app's privacy and support pages, which live
+# on interestingly.app. Permanent (301) redirects, served by Cloudflare; GitHub Pages ignores this file.
+/privacy   https://interestingly.app/privacy   301
+/privacy/  https://interestingly.app/privacy   301
+/support   https://interestingly.app/support   301
+/support/  https://interestingly.app/support   301
